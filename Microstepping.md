@@ -1,1 +1,1 @@
-![Microspepping diagram](img/Stepper-motor-current-microstep-scaled.jpg)
+![Microspepping diagram](https://github.com/Delsian/servo57d/img/Stepper-motor-current-microstep-scaled.jpg)
