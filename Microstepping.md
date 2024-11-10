@@ -1,0 +1,1 @@
+![Microspepping diagram](img/Stepper-motor-current-microstep-scaled.jpg)
