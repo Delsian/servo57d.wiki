@@ -1,1 +1,1 @@
-![Microspepping diagram](img/microstep.jpg)
+![Microspepping diagram](images/microstep.jpg)
